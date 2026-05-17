@@ -89,7 +89,7 @@ app.post('/api/full-research', async (req, res) => {
 });
 
 app.get('/api/health', (_req, res) => {
-  res.json({ status: 'ok', reddit: !!process.env.REDDIT_CLIENT_ID, llm: !!process.env.LLM_API_KEY });
+  res.json({ status: 'ok', llm: !!process.env.LLM_API_KEY });
 });
 
 const PORT = process.env.PORT || 3001;
